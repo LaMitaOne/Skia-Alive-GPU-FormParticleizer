@@ -1,4 +1,4 @@
-# SkiaAliveGPUFormParticleizer v0.1 Prototype  
+# Skia-Alive-GPU-FormParticleizer v0.1 Prototype  
 
 **Another mad scientist experiment.** Instead of building new custom GPU particle components from scratch, we just particleize the *entire* existing FireMonkey (FMX) form — turning every standard control (`TButton`, `TMemo`, `TStringGrid`, `TTreeView`, `TCheckBox`, `TRadioButton`, `TProgressBar`, `TComboBox`, `TImage`) into a live, interactive OpenGL 4.3 compute-shader particle field.
 
