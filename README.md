@@ -38,7 +38,7 @@ Drop `TFormParticleizer` onto your FMX form (or create it in code) and enable it
 
 ```delphi
 uses
-  uFormParticleizer;
+  SkiaAliveGPUFormParticleizer;
 
 procedure TMainForm.FormCreate(Sender: TObject);
 begin
