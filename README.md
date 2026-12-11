@@ -5,11 +5,23 @@
 Drop a single `TFormParticleizer` onto any standard FMX form, and every visible pixel of your UI maps **1:1 to a GPU particle** with zero upper particle cap — while the real controls stay 100% interactive underneath (typing, text selection, grid navigation, scrolling, clicks, and hover states).
             
 [![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/LaMitaOne/Skia-Alive-GPU-FormParticleizer)    
-      
-<img height="350" alt="particles" src="https://github.com/user-attachments/assets/34206572-a8a2-4088-9f30-f2986d433b38" />
+    
+https://github.com/user-attachments/assets/8ca31011-8e20-429f-971b-ba26c593f5ed
+          
+<img height="250" alt="particles" src="https://github.com/user-attachments/assets/34206572-a8a2-4088-9f30-f2986d433b38" />
   
-<img height="350" alt="fmx" src="https://github.com/user-attachments/assets/4a24a607-d2c5-4ced-93ce-df1ff312e934" />
+<img height="250" alt="fmx" src="https://github.com/user-attachments/assets/4a24a607-d2c5-4ced-93ce-df1ff312e934" />
+   
+Sample Video: https://youtu.be/0_-Enr-D4Ig     
 
+
+
+
+
+
+
+
+  
 ---  
   
 ## Features (v0.1)  
