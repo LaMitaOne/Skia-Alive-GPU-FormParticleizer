@@ -1,6 +1,6 @@
 # Skia-Alive-GPU-FormParticleizer v0.1 Prototype  
 
-**Another mad scientist experiment.** Instead of building new custom GPU particle components from scratch, we just particleize the *entire* existing FireMonkey (FMX) form — turning every standard control (`TButton`, `TMemo`, `TStringGrid`, `TTreeView`, `TCheckBox`, `TRadioButton`, `TProgressBar`, `TComboBox`, `TImage`) into a live, interactive OpenGL 4.3 compute-shader particle field.
+**Another mad scientist experiment.** Instead of building new custom GPU particle components from scratch(like in [Skia-GPU-Alive-Particle-Components](https://github.com/LaMitaOne/Skia-GPU-Alive-Particle-Components)   ), we just particleize the *entire* existing FireMonkey (FMX) form — turning every standard control (`TButton`, `TMemo`, `TStringGrid`, `TTreeView`, `TCheckBox`, `TRadioButton`, `TProgressBar`, `TComboBox`, `TImage`) into a live, interactive OpenGL 4.3 compute-shader particle field.
 
 Drop a single `TFormParticleizer` onto any standard FMX form, and every visible pixel of your UI maps **1:1 to a GPU particle** with zero upper particle cap — while the real controls stay 100% interactive underneath (typing, text selection, grid navigation, scrolling, clicks, and hover states).
             
