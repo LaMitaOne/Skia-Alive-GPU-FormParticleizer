@@ -42,12 +42,15 @@ uses
 
 procedure TMainForm.FormCreate(Sender: TObject);
 begin
-  FParticleizer := TFormParticleizer.Create(Self);
-  FParticleizer.Parent := Self;
-  FParticleizer.Align := TAlignLayout.Contents;
-  FParticleizer.BackgroundEffect := pbeSnowMelt;
-  FParticleizer.HoverEffect := pheLiquidWarp;
-  FParticleizer.Enabled := True;
+  FOverlay := TFormParticleizer.Create(Self);
+  FOverlay.Parent := Self;
+  FOverlay.Align := TAlignLayout.Client;
+  FOverlay.HitTest := False;
+  FOverlay.OverlayScanIntervalMS := 16;
+  FOverlay.HideUnderlyingControls := False;
+  FOverlay.BringToFront;
+  RegisterTree(Self);
+  FOverlay.InitGL;
 end;
 ```  
 
